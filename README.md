@@ -1,46 +1,49 @@
-## Hi there 👋
+# Olá! Eu sou a Jaciele Freitas 👋
 
-<!--
-**jacielefreitas63-tech/jacielefreitas63-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedora web freelancer — crio **sites, landing pages e sistemas** que transformam visitantes em clientes.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-# Eu sou a Jaciele Freitas! 👋
-
-Seja bem-vindo(a) ao meu perfil do GitHub. Atualmente, estou em transição de carreira, migrando de experiências anteriores para me dedicar ao universo da *Análise de Dados*. Sou apaixonada por transformar dados brutos em insights que apoiam a tomada de decisões estratégicas.
+Trabalho com projetos para clínicas, advogados, lojas e profissionais autônomos: páginas rápidas, responsivas e com contato direto pelo WhatsApp, prontas para publicar.
 
 ---
 
-### 🚀 Sobre Mim
-* 🎓 Estudante de *Análise e Ciência de Dados*.
-* 🎯 Foco em desenvolver habilidades sólidas para resolver problemas reais de negócios.
-* 🧠 Aprendizado contínuo, resiliência e dedicação diária para construir uma base técnica robusta.
+## 💻 O que eu faço
+
+- **Landing pages** que convertem: hero claro, prova social, formulário e botão de WhatsApp em destaque
+- **Sites institucionais completos**: várias páginas, agendamento online e área administrativa
+- **Lojas online**: vitrine, carrinho, cálculo de frete e finalização pelo WhatsApp
+- **Sistemas de agendamento**: escolha de serviço, profissional, data e horário, com painel de controle
+- **Integração com WhatsApp** e SEO básico em todos os projetos
+
+## 🛠️ Tecnologias
+
+- **Web:** HTML5, CSS3, JavaScript, TypeScript
+- **Ferramentas:** Git, GitHub, Figma, Canva
 
 ---
 
-### 🛠️ Tecnologias e Ferramentas
-* *Linguagens de Programação:* Python (Pandas, NumPy)
-* *Banco de Dados:* SQL (Consultas, Estruturação e Modelagem)
-* *Manipulação e Análise:* Google Sheets / Excel Avançado / LookerStudio
-* *Apresentação e Prototipagem:* Figma, Canva
-  
+## 🚀 Projetos web em destaque
+
+| Projeto | Demonstração ao vivo |
+|---|---|
+| [Site Completo — Clínica Sorriso Pleno](https://github.com/jacielefreitas63-tech/site-completo-clinica) — site institucional com agendamento online e área administrativa | [Ver demo](https://jacielefreitas63-tech.github.io/site-completo-clinica/) |
+| [Loja Online — Doce Viagem](https://github.com/jacielefreitas63-tech/loja-online-carrinho) — vitrine, carrinho e finalização pelo WhatsApp | [Ver demo](https://jacielefreitas63-tech.github.io/loja-online-carrinho/) |
+| [Agenda Fácil — Sistema de Agendamento](https://github.com/jacielefreitas63-tech/sistema-agendamento) — agendamento em 4 passos com painel | [Ver demo](https://jacielefreitas63-tech.github.io/sistema-agendamento/) |
+| [Landing Page — Clínica Vida Plena](https://github.com/jacielefreitas63-tech/-landing-page-clinica-medica-) — landing page médica com agendamento pelo WhatsApp | [Ver demo](https://jacielefreitas63-tech.github.io/-landing-page-clinica-medica-/) |
+| [Landing Page — Advocacia](https://github.com/jacielefreitas63-tech/landing-page-advogado) — landing page para advogado com formulário via WhatsApp | [Ver demo](https://jacielefreitas63-tech.github.io/landing-page-advogado/) |
+| [Simulador de Atendimento e Orçamento via WhatsApp](https://github.com/jacielefreitas63-tech/kora-sistemas-simulador) — cálculo de orçamento com desconto progressivo | [Ver demo](https://jacielefreitas63-tech.github.io/kora-sistemas-simulador/) |
+| [Lucro Real — Calculadora de Precificação](https://github.com/jacielefreitas63-tech/calculadora-precificacao-lucro) — preço ideal de venda com taxas e margem | [Ver demo](https://jacielefreitas63-tech.github.io/calculadora-precificacao-lucro/) |
 
 ---
 
-### 📂 Meus Projetos em Destaque
+## 🎓 Formação complementar
 
-* 📊 *Tratamento e Limpeza de Dados com Python:* Análise e higienização de bases de dados utilizando Python e Pandas para tratamento de valores nulos, duplicatas e formatos de data.
+Estudante de **Ciência de Dados**, com Python (Pandas, NumPy), SQL e Neo4j. A base em dados complementa o trabalho web: ajuda a entender o negócio do cliente, organizar informações e tomar decisões com base em números — mas o meu foco hoje é **desenvolvimento web**.
 
 ---
 
-### 📫 Vamos nos conectar?
-* 💼 *LinkedIn:* [Jaciele Freitas ] www.linkedin.com/in/jaciele-guillen
+## 📫 Vamos nos conectar?
+
+- 💼 **LinkedIn:** [Jaciele Freitas](https://www.linkedin.com/in/jaciele-guillen)
+- 💻 **GitHub:** [jacielefreitas63-tech](https://github.com/jacielefreitas63-tech)
+
+Precisa de um site ou landing page? Vamos conversar!
